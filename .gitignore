@@ -1,0 +1,33 @@
+# WordPress
+*.log
+wp-config.php
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Build artifacts
+*.zip
+*.tar.gz
+/dist/
+/build/
+
+# Environment & secrets
+.env
+.env.*
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# PHPUnit
+.phpunit.result.cache
+/coverage/

@@ -1,0 +1,600 @@
+# French (Canada) translation for the Cleaning Booking plugin.
+# Copyright (C) Izzy Cleaning Group
+msgid ""
+msgstr ""
+"Project-Id-Version: cleaning-booking 1.1.0\n"
+"PO-Revision-Date: 2026-05-07 00:00+0000\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# ── Progress dots ──────────────────────────────────────────────────────────────
+msgid "Type"
+msgstr "Type"
+
+msgid "Service"
+msgstr "Service"
+
+msgid "Details"
+msgstr "Détails"
+
+msgid "Customize"
+msgstr "Personnaliser"
+
+msgid "Contact"
+msgstr "Contact"
+
+# ── Step 1: Type ───────────────────────────────────────────────────────────────
+msgid "What type of cleaning do you need?"
+msgstr "Quel type de nettoyage vous faut-il?"
+
+msgid "Choose the option that best fits your space"
+msgstr "Choisissez l'option qui convient le mieux à votre espace"
+
+msgid "Residential"
+msgstr "Résidentiel"
+
+msgid "Homes, apartments & condos"
+msgstr "Maisons, appartements et condos"
+
+msgid "Commercial"
+msgstr "Commercial"
+
+msgid "Offices, retail & commercial spaces"
+msgstr "Bureaux, commerces et espaces commerciaux"
+
+msgid "Please select a type to continue."
+msgstr "Veuillez sélectionner un type pour continuer."
+
+msgid "Continue"
+msgstr "Continuer"
+
+# ── Step 2: Service — section headings ─────────────────────────────────────────
+msgid "Select your cleaning service"
+msgstr "Sélectionnez votre service de nettoyage"
+
+msgid "Recurring services are commitment-free"
+msgstr "Les services récurrents sont sans engagement"
+
+msgid "3 Hour Minimum"
+msgstr "Minimum 3 heures"
+
+msgid "Please select a service to continue."
+msgstr "Veuillez sélectionner un service pour continuer."
+
+msgid "Recurring Services"
+msgstr "Services récurrents"
+
+msgid "One-Time Services"
+msgstr "Services ponctuels"
+
+msgid "Recurring Commercial Services"
+msgstr "Services commerciaux récurrents"
+
+msgid "One-Time Commercial Services"
+msgstr "Services commerciaux ponctuels"
+
+msgid "From $%s for 3 hrs"
+msgstr "À partir de %s $ pour 3 h"
+
+msgid "From $%s"
+msgstr "À partir de %s $"
+
+msgid "Back"
+msgstr "Retour"
+
+# ── Step 2: Residential service card names ─────────────────────────────────────
+msgid "Weekly"
+msgstr "Hebdomadaire"
+
+msgid "Bi-Weekly"
+msgstr "Bihebdomadaire"
+
+msgid "Monthly"
+msgstr "Mensuel"
+
+msgid "Deep Clean"
+msgstr "Nettoyage en profondeur"
+
+msgid "Move-in/Move-out Clean"
+msgstr "Nettoyage emménagement/déménagement"
+
+msgid "Post Construction Clean"
+msgstr "Nettoyage post-construction"
+
+# ── Step 2: Residential service card sub-labels ────────────────────────────────
+msgid "Weekly (Every week)"
+msgstr "Hebdomadaire (chaque semaine)"
+
+msgid "Bi-Weekly (Every 2 weeks)"
+msgstr "Bihebdomadaire (toutes les 2 semaines)"
+
+msgid "Monthly (Once per month)"
+msgstr "Mensuel (une fois par mois)"
+
+# ── Step 2: Commercial service card names ──────────────────────────────────────
+msgid "Weekly Office"
+msgstr "Bureau hebdomadaire"
+
+msgid "Bi-Weekly Office"
+msgstr "Bureau bihebdomadaire"
+
+msgid "Monthly Office"
+msgstr "Bureau mensuel"
+
+msgid "Deep Office Clean"
+msgstr "Nettoyage de bureau en profondeur"
+
+msgid "Commercial Move-in/out"
+msgstr "Commercial emménagement/déménagement"
+
+msgid "Post Construction Commercial"
+msgstr "Post-construction commercial"
+
+# ── Step 2: Commercial service card sub-labels ─────────────────────────────────
+msgid "Weekly Office Cleaning"
+msgstr "Nettoyage de bureau hebdomadaire"
+
+msgid "Bi-Weekly Office Cleaning"
+msgstr "Nettoyage de bureau bihebdomadaire"
+
+msgid "Monthly Office Cleaning"
+msgstr "Nettoyage de bureau mensuel"
+
+msgid "Commercial Move-in/Move-out"
+msgstr "Commercial emménagement/déménagement"
+
+msgid "Post Construction (Commercial)"
+msgstr "Post-construction (commercial)"
+
+# ── Step 3: Details ────────────────────────────────────────────────────────────
+msgid "Home Details"
+msgstr "Détails du domicile"
+
+msgid "Commercial Space Details"
+msgstr "Détails de l'espace commercial"
+
+msgid "Space Type"
+msgstr "Type d'espace"
+
+msgid "I don't know"
+msgstr "Je ne sais pas"
+
+# ── Step 3: Slider labels ──────────────────────────────────────────────────────
+msgid "Bedrooms"
+msgstr "Chambres"
+
+msgid "Bathrooms"
+msgstr "Salles de bain"
+
+msgid "Kitchens"
+msgstr "Cuisines"
+
+msgid "Extra Rooms"
+msgstr "Pièces supplémentaires"
+
+msgid "Square Footage"
+msgstr "Superficie"
+
+msgid "Offices / Work Areas"
+msgstr "Bureaux / Espaces de travail"
+
+msgid "Floors"
+msgstr "Étages"
+
+# ── Step 3: Slider notes ───────────────────────────────────────────────────────
+msgid "e.g. Game room, Basement, Fitness room, Office"
+msgstr "p. ex., Salle de jeux, Sous-sol, Salle de sport, Bureau"
+
+# ── Step 3: Space types ────────────────────────────────────────────────────────
+msgid "Office"
+msgstr "Bureau"
+
+msgid "Retail"
+msgstr "Commerce"
+
+msgid "Restaurant"
+msgstr "Restaurant"
+
+msgid "Healthcare"
+msgstr "Santé"
+
+msgid "Warehouse"
+msgstr "Entrepôt"
+
+msgid "Other"
+msgstr "Autre"
+
+# ── Step 4: Customize ──────────────────────────────────────────────────────────
+msgid "Customize Your Service"
+msgstr "Personnalisez votre service"
+
+msgid "Optional — you can discuss details with our expert by phone"
+msgstr "Facultatif — vous pouvez discuter des détails avec notre expert par téléphone"
+
+msgid "tasks selected"
+msgstr "tâches sélectionnées"
+
+msgid "Additional Options"
+msgstr "Options supplémentaires"
+
+msgid "May require additional time"
+msgstr "Peut nécessiter du temps supplémentaire"
+
+msgid "Special Services"
+msgstr "Services spéciaux"
+
+msgid "Extra fees waived on bi-weekly & more frequent recurring subscriptions!"
+msgstr "Frais supplémentaires annulés pour les abonnements bihebdomadaires et plus fréquents!"
+
+msgid "Windows (Inside only, winter)"
+msgstr "Fenêtres (intérieur seulement, hiver)"
+
+msgid "Interior Windows"
+msgstr "Fenêtres intérieures"
+
+msgid "each"
+msgstr "chacune"
+
+msgid "Decrease"
+msgstr "Diminuer"
+
+msgid "Increase"
+msgstr "Augmenter"
+
+msgid "Bed Making Preference"
+msgstr "Préférence pour les lits"
+
+msgid "Tucked"
+msgstr "Bordé"
+
+msgid "Untucked"
+msgstr "Non bordé"
+
+msgid "Starting Estimate:"
+msgstr "Estimation de départ :"
+
+msgid "* final price confirmed by our team"
+msgstr "* prix final confirmé par notre équipe"
+
+# ── Step 4: Residential task groups ───────────────────────────────────────────
+msgid "Kitchen"
+msgstr "Cuisine"
+
+msgid "Living Areas"
+msgstr "Espaces de vie"
+
+msgid "Optional Housekeeping Chores (May require additional time)"
+msgstr "Tâches ménagères facultatives (peut nécessiter du temps supplémentaire)"
+
+# ── Step 4: Residential task items — Kitchen ───────────────────────────────────
+msgid "Clean countertops & surfaces"
+msgstr "Nettoyer les comptoirs et les surfaces"
+
+msgid "Clean stovetop & appliance exteriors"
+msgstr "Nettoyer la cuisinière et l'extérieur des appareils"
+
+msgid "Wipe exterior of cabinets"
+msgstr "Essuyer l'extérieur des armoires"
+
+msgid "Clean sink & fixtures"
+msgstr "Nettoyer l'évier et les robinets"
+
+msgid "Sweep & mop floors"
+msgstr "Balayer et laver les planchers"
+
+# ── Step 4: Residential task items — Bathrooms ────────────────────────────────
+msgid "Clean & disinfect toilet, sink, tub/shower"
+msgstr "Nettoyer et désinfecter les toilettes, l'évier, le bain/la douche"
+
+msgid "Wipe mirrors & fixtures"
+msgstr "Essuyer les miroirs et les robinets"
+
+msgid "Sanitize high-touch spots (doorknobs, handles, switches)"
+msgstr "Désinfecter les zones fréquemment touchées (poignées, interrupteurs)"
+
+msgid "Empty trash & replace liner"
+msgstr "Vider les poubelles et remplacer les sacs"
+
+# ── Step 4: Residential task items — Living Areas ─────────────────────────────
+msgid "Dust furniture & surfaces"
+msgstr "Dépoussiérer les meubles et les surfaces"
+
+msgid "Vacuum carpets & rugs"
+msgstr "Aspirer les tapis et les carpettes"
+
+msgid "Wipe high-touch spots"
+msgstr "Essuyer les zones fréquemment touchées"
+
+msgid "Tidy & organize visible areas"
+msgstr "Ranger et organiser les espaces visibles"
+
+# ── Step 4: Residential task items — Bedrooms ─────────────────────────────────
+msgid "Make beds"
+msgstr "Faire les lits"
+
+msgid "Empty trash"
+msgstr "Vider les poubelles"
+
+# ── Step 4: Residential task items — Optional ─────────────────────────────────
+msgid "Wash dishes / load dishwasher"
+msgstr "Faire la vaisselle / charger le lave-vaisselle"
+
+msgid "Clean microwave interior"
+msgstr "Nettoyer l'intérieur du micro-ondes"
+
+msgid "Wipe down small appliances"
+msgstr "Essuyer les petits appareils"
+
+msgid "Take out trash & recycling"
+msgstr "Sortir les ordures et le recyclage"
+
+msgid "Water plants"
+msgstr "Arroser les plantes"
+
+msgid "Tidy entryway / mudroom"
+msgstr "Ranger l'entrée / le vestibule"
+
+msgid "Wipe light switches & outlet covers"
+msgstr "Essuyer les interrupteurs et les prises"
+
+msgid "Clean patio / balcony (sweep)"
+msgstr "Nettoyer le patio / balcon (balayer)"
+
+msgid "Fold & put away laundry"
+msgstr "Plier et ranger le linge"
+
+# ── Step 4: Commercial task groups ────────────────────────────────────────────
+msgid "Entrance & Reception"
+msgstr "Entrée et réception"
+
+msgid "Workstations & Offices"
+msgstr "Postes de travail et bureaux"
+
+msgid "Kitchen / Break Room"
+msgstr "Cuisine / Salle de pause"
+
+msgid "Meeting Rooms"
+msgstr "Salles de réunion"
+
+msgid "Common Areas & Hallways"
+msgstr "Zones communes et couloirs"
+
+# ── Step 4: Commercial task items — Entrance & Reception ──────────────────────
+msgid "Clean entrance mats & doors"
+msgstr "Nettoyer les tapis d'entrée et les portes"
+
+msgid "Wipe reception desk & surfaces"
+msgstr "Essuyer le bureau d'accueil et les surfaces"
+
+msgid "Sanitize high-touch points (handles, intercom)"
+msgstr "Désinfecter les points de contact fréquents (poignées, interphone)"
+
+msgid "Sweep & mop entrance floors"
+msgstr "Balayer et laver les sols de l'entrée"
+
+# ── Step 4: Commercial task items — Workstations & Offices ────────────────────
+msgid "Wipe down desks and monitors"
+msgstr "Essuyer les bureaux et les écrans"
+
+msgid "Sanitize keyboards and phones"
+msgstr "Désinfecter les claviers et les téléphones"
+
+msgid "Dust shelves and filing cabinets"
+msgstr "Dépoussiérer les étagères et les classeurs"
+
+msgid "Vacuum carpets and chairs"
+msgstr "Aspirer les tapis et les chaises"
+
+msgid "Clean glass partitions and doors"
+msgstr "Nettoyer les cloisons et portes en verre"
+
+# ── Step 4: Commercial task items — Bathrooms ─────────────────────────────────
+msgid "Clean & disinfect toilets and urinals"
+msgstr "Nettoyer et désinfecter les toilettes et les urinoirs"
+
+msgid "Scrub sinks and faucets"
+msgstr "Récurer les éviers et les robinets"
+
+msgid "Restock soap, paper towels & toilet paper"
+msgstr "Réapprovisionner le savon, les essuie-mains et le papier toilette"
+
+msgid "Wipe mirrors and surfaces"
+msgstr "Essuyer les miroirs et les surfaces"
+
+# ── Step 4: Commercial task items — Kitchen / Break Room ──────────────────────
+msgid "Wipe countertops and table surfaces"
+msgstr "Essuyer les comptoirs et les surfaces des tables"
+
+msgid "Clean microwave interior & exterior"
+msgstr "Nettoyer l'intérieur et l'extérieur du micro-ondes"
+
+msgid "Clean sink and fixtures"
+msgstr "Nettoyer l'évier et les robinets"
+
+msgid "Wipe appliance exteriors (fridge, toaster, etc.)"
+msgstr "Essuyer l'extérieur des appareils (réfrigérateur, grille-pain, etc.)"
+
+# ── Step 4: Commercial task items — Meeting Rooms ─────────────────────────────
+msgid "Wipe conference table & chairs"
+msgstr "Essuyer la table de conférence et les chaises"
+
+msgid "Clean whiteboard / glass board"
+msgstr "Nettoyer le tableau blanc / tableau en verre"
+
+msgid "Dust AV equipment and surfaces"
+msgstr "Dépoussiérer l'équipement audiovisuel et les surfaces"
+
+msgid "Vacuum carpet or mop floors"
+msgstr "Aspirer la moquette ou laver les planchers"
+
+# ── Step 4: Commercial task items — Common Areas & Hallways ───────────────────
+msgid "Vacuum carpets and rugs"
+msgstr "Aspirer les tapis et les carpettes"
+
+msgid "Sweep & mop hard floors"
+msgstr "Balayer et laver les sols durs"
+
+msgid "Dust handrails and ledges"
+msgstr "Dépoussiérer les rampes et les rebords"
+
+msgid "Wipe elevator buttons and door frames"
+msgstr "Essuyer les boutons d'ascenseur et les cadres de portes"
+
+msgid "Empty trash cans"
+msgstr "Vider les poubelles"
+
+# ── Step 4: Residential add-ons ───────────────────────────────────────────────
+msgid "Extra dirty baseboards"
+msgstr "Plinthes très sales"
+
+msgid "Inside Cabinets"
+msgstr "Intérieur des armoires"
+
+msgid "I smoke inside"
+msgstr "Je fume à l'intérieur"
+
+msgid "I have pets"
+msgstr "J'ai des animaux de compagnie"
+
+# ── Step 4: Commercial add-ons ────────────────────────────────────────────────
+msgid "Extra dirty areas"
+msgstr "Zones très sales"
+
+msgid "Inside cabinets"
+msgstr "Intérieur des armoires"
+
+msgid "Sanitization service"
+msgstr "Service de désinfection"
+
+msgid "Post-event cleanup"
+msgstr "Nettoyage post-événement"
+
+# ── Step 4: Residential special services ──────────────────────────────────────
+msgid "Inside Fridge"
+msgstr "Intérieur du réfrigérateur"
+
+msgid "Inside Oven"
+msgstr "Intérieur du four"
+
+msgid "Grout Cleaning"
+msgstr "Nettoyage des joints"
+
+msgid "Upholstery Deep Clean (Full Carpets, Couches, Chairs)"
+msgstr "Nettoyage en profondeur des tissus (tapis, canapés, chaises)"
+
+# ── Step 4: Commercial special services ───────────────────────────────────────
+msgid "Floor Waxing/Buffing"
+msgstr "Cirage/polissage des planchers"
+
+msgid "Carpet Shampooing"
+msgstr "Shampouinage des tapis"
+
+msgid "High Dusting Package"
+msgstr "Forfait dépoussiérage en hauteur"
+
+msgid "Exterior Window Cleaning"
+msgstr "Nettoyage des fenêtres extérieures"
+
+# ── Step 5: Contact ────────────────────────────────────────────────────────────
+msgid "Contact Information"
+msgstr "Coordonnées"
+
+msgid "An expert will reach out to finalize your cleaning needs and confirm your estimate"
+msgstr "Un expert vous contactera pour finaliser vos besoins de nettoyage et confirmer votre estimation"
+
+msgid "Your Estimate:"
+msgstr "Votre estimation :"
+
+msgid "* starting estimate"
+msgstr "* estimation de départ"
+
+msgid "Your name *"
+msgstr "Votre nom *"
+
+msgid "your@email.com *"
+msgstr "votre@courriel.com *"
+
+msgid "(514) 123-4567 *"
+msgstr "(514) 123-4567 *"
+
+msgid "Neighborhood (e.g., Plateau, Westmount — optional)"
+msgstr "Quartier (p. ex., Plateau, Westmount — facultatif)"
+
+msgid "Preferred Contact Method *"
+msgstr "Méthode de contact préférée *"
+
+msgid "Additional Notes"
+msgstr "Notes supplémentaires"
+
+msgid "optional"
+msgstr "facultatif"
+
+msgid "Anything specific you'd like us to know? (e.g., allergies, access instructions, focus areas...)"
+msgstr "Quelque chose de particulier à nous communiquer? (p. ex., allergies, instructions d'accès, zones prioritaires...)"
+
+msgid "Discount Code"
+msgstr "Code de réduction"
+
+msgid "Enter your discount code"
+msgstr "Entrez votre code de réduction"
+
+msgid "Submit Request"
+msgstr "Soumettre la demande"
+
+# ── Step 6: Thank you ──────────────────────────────────────────────────────────
+msgid "Thank You!"
+msgstr "Merci!"
+
+msgid "We've received your request"
+msgstr "Nous avons bien reçu votre demande"
+
+msgid "Thank you for reaching out! We will do our best to reach out today or tomorrow."
+msgstr "Merci de nous avoir contactés! Nous ferons de notre mieux pour vous rejoindre aujourd'hui ou demain."
+
+msgid "What Happens Next?"
+msgstr "Quelle est la prochaine étape?"
+
+msgid "Review"
+msgstr "Révision"
+
+msgid "Our team reviews your request and prepares a customized quote."
+msgstr "Notre équipe examine votre demande et prépare un devis personnalisé."
+
+msgid "We will reach out today or tomorrow via your preferred method."
+msgstr "Nous vous contacterons aujourd'hui ou demain via votre méthode préférée."
+
+msgid "Schedule"
+msgstr "Planification"
+
+msgid "Once approved, we'll schedule your cleaning at your convenience."
+msgstr "Une fois approuvé, nous planifierons votre nettoyage à votre convenance."
+
+# ── Emails ─────────────────────────────────────────────────────────────────────
+msgid "We received your quote request — %s"
+msgstr "Nous avons reçu votre demande de devis — %s"
+
+# ── AJAX / server-side errors ──────────────────────────────────────────────────
+msgid "Please fill in all required fields."
+msgstr "Veuillez remplir tous les champs obligatoires."
+
+msgid "Please enter a valid email address."
+msgstr "Veuillez entrer une adresse courriel valide."
+
+msgid "Could not save your request. Please try again."
+msgstr "Impossible d'enregistrer votre demande. Veuillez réessayer."
+
+# ── JS errors (passed via wp_localize_script) ──────────────────────────────────
+msgid "Please fill in your name, email and phone number."
+msgstr "Veuillez remplir votre nom, courriel et numéro de téléphone."
+
+msgid "Please choose a preferred contact method."
+msgstr "Veuillez choisir une méthode de contact préférée."
+
+msgid "An error occurred. Please try again."
+msgstr "Une erreur s'est produite. Veuillez réessayer."
+
+msgid "Network error. Please check your connection and try again."
+msgstr "Erreur réseau. Veuillez vérifier votre connexion et réessayer."
